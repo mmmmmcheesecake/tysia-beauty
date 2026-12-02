@@ -1,0 +1,62 @@
+/*
+ * Design tokens — paleta inspirowana profilem @tysiaabeauty:
+ * kremowa biel, pudrowy róż, przygaszona malina z nagłówków jej grafik,
+ * ciemna zieleń liści lilii (motyw przewodni) i ciepły brąz tekstu.
+ */
+:root {
+  /* Kolory */
+  --color-cream: #f8f3ee;
+  --color-porcelain: #fcfaf7;
+  --color-powder: #f1e3de;
+  --color-blush: #e6cbc4;
+  --color-rose: #b8657e;
+  --color-rose-deep: #94485f;
+  --color-rose-light: #e9b8c4;
+  --color-ink: #34261f;
+  --color-ink-soft: #6c5850;
+  --color-ink-faint: #9a8880;
+  --color-lily: #2e3530;
+  --color-lily-deep: #232925;
+  --color-lily-text: #efe8e0;
+  --color-lily-muted: #b9b4aa;
+  --color-gold: #b39a70;
+  --color-line: rgb(52 38 31 / 0.14);
+  --color-line-strong: rgb(52 38 31 / 0.28);
+  --color-line-light: rgb(239 232 224 / 0.16);
+
+  /* Typografia */
+  --font-display: 'Gilda Display', 'Cormorant Garamond', Georgia, serif;
+  --font-accent: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Jost Variable', 'Jost', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.1875rem;
+  --text-xl: clamp(1.35rem, 1.1rem + 0.9vw, 1.75rem);
+  --text-2xl: clamp(1.75rem, 1.3rem + 1.6vw, 2.5rem);
+  --text-3xl: clamp(2.4rem, 1.6rem + 3vw, 4rem);
+  --text-hero: clamp(2.9rem, 1.6rem + 5.2vw, 6.1rem);
+
+  /* Odstępy i układ */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 6.5rem;
+  --section-y: clamp(5rem, 3.5rem + 6vw, 9.5rem);
+  --container: 1240px;
+  --gutter: clamp(1.25rem, 0.5rem + 3vw, 3rem);
+  --header-h: 76px;
+
+  /* Ruch */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 180ms;
+  --dur-base: 320ms;
+  --dur-slow: 900ms;
+}

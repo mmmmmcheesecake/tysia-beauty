@@ -1,0 +1,468 @@
+{
+  "baby-boomer-baby-blue": {
+    "width": 1601,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#888888"
+  },
+  "baby-boomer-cyrkonie": {
+    "width": 1440,
+    "height": 1830,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#584838"
+  },
+  "baby-boomer-kwiatki": {
+    "width": 1500,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#886858"
+  },
+  "bambi": {
+    "width": 1606,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#f8f8f8"
+  },
+  "braz-biel-fale": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#886858"
+  },
+  "brokatowy-french": {
+    "width": 1687,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#787878"
+  },
+  "burgund-baby-blue": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#181818"
+  },
+  "burgund-dlugie": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#381838"
+  },
+  "crazy-cyrkonie": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#787878"
+  },
+  "crazy-jesien": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#f8f8f8"
+  },
+  "crazy-kropki-zloto": {
+    "width": 1671,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#080808"
+  },
+  "czekoladowy-kwadrat": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#a8a8a8"
+  },
+  "french-kokardki-perly": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#f8f8e8"
+  },
+  "french-kwadrat": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#989898"
+  },
+  "french-malowane-kwiaty": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#888888"
+  },
+  "french-romantyczny": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#989898"
+  },
+  "french-rozowy-zareczyny": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#e8e8e8"
+  },
+  "french-szylkret": {
+    "width": 1500,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#080808"
+  },
+  "french-zel-kwiatki": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#a8a8a8"
+  },
+  "glam-pantera": {
+    "width": 1508,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#785848"
+  },
+  "halloween-klaun": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#380808"
+  },
+  "hero-bordowy-french": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#081818"
+  },
+  "hero-chrome-perlowy": {
+    "width": 971,
+    "height": 1016,
+    "widths": [
+      480,
+      960,
+      971
+    ],
+    "color": "#885848"
+  },
+  "klasyczna-czerwien": {
+    "width": 1918,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#d8d8d8"
+  },
+  "korekta-migdal-kropki": {
+    "width": 1440,
+    "height": 1920,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#181818"
+  },
+  "krotkie-drobinki": {
+    "width": 1742,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#888888"
+  },
+  "lilie-braz": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#484848"
+  },
+  "maslany-zolty-kropki": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#181818"
+  },
+  "metamorfoza-1": {
+    "width": 1125,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1125
+    ],
+    "color": "#c8c8c8"
+  },
+  "metamorfoza-2": {
+    "width": 640,
+    "height": 1136,
+    "widths": [
+      480,
+      640
+    ],
+    "color": "#b8a898"
+  },
+  "metamorfoza-3": {
+    "width": 640,
+    "height": 1136,
+    "widths": [
+      480,
+      640
+    ],
+    "color": "#382818"
+  },
+  "metamorfoza-4": {
+    "width": 1125,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1125
+    ],
+    "color": "#080808"
+  },
+  "metamorfoza-5": {
+    "width": 640,
+    "height": 1136,
+    "widths": [
+      480,
+      640
+    ],
+    "color": "#484848"
+  },
+  "metamorfoza-6": {
+    "width": 1125,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1125
+    ],
+    "color": "#c8c8c8"
+  },
+  "mleczny-basic": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#281818"
+  },
+  "mleczny-french-kropki": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#080808"
+  },
+  "nude-czarne-kwiaty": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#a8a8a8"
+  },
+  "nude-zloto": {
+    "width": 1599,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#885848"
+  },
+  "ombre-granat-3d": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#a8a8a8"
+  },
+  "ostry-kwadrat-french": {
+    "width": 1500,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#d8d8d8"
+  },
+  "roz-czern-kwiat-3d": {
+    "width": 1500,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#383838"
+  },
+  "silver-cat-eye": {
+    "width": 720,
+    "height": 899,
+    "widths": [
+      480,
+      720
+    ],
+    "color": "#b8b8b8"
+  },
+  "stanowisko-biurko": {
+    "width": 1170,
+    "height": 1456,
+    "widths": [
+      480,
+      960,
+      1170
+    ],
+    "color": "#383838"
+  },
+  "stanowisko-pokoj": {
+    "width": 1170,
+    "height": 1581,
+    "widths": [
+      480,
+      960,
+      1170
+    ],
+    "color": "#686868"
+  },
+  "szpony": {
+    "width": 1500,
+    "height": 2000,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#181818"
+  },
+  "wisienki-panterka": {
+    "width": 1440,
+    "height": 1466,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#584838"
+  },
+  "zloty-shimmer": {
+    "width": 1440,
+    "height": 1800,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "color": "#b8b8b8"
+  }
+}

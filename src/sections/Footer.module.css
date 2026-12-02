@@ -1,0 +1,114 @@
+.footer {
+  background: var(--color-lily-deep);
+  color: var(--color-lily-text);
+  font-size: var(--text-sm);
+}
+
+.top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 0.7fr) minmax(0, 1fr);
+  gap: var(--space-7);
+  padding-block: clamp(3.5rem, 2.5rem + 4vw, 6rem);
+}
+
+.wordmark {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 1.4rem + 2.5vw, 3.4rem);
+  letter-spacing: 0.12em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.mark {
+  flex: none;
+  color: var(--color-rose-light);
+}
+
+.tagline {
+  margin-top: var(--space-4);
+  color: var(--color-lily-muted);
+  letter-spacing: 0.04em;
+}
+
+.colTitle {
+  margin-bottom: var(--space-4);
+  color: var(--color-rose-light);
+  font-size: var(--text-xs);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.col ul {
+  display: grid;
+  gap: var(--space-2);
+  list-style: none;
+}
+
+.col a,
+.linkButton {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-lily-text);
+  font-size: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color var(--dur-base) var(--ease-out);
+}
+
+.col a:hover,
+.linkButton:hover {
+  color: var(--color-rose-light);
+}
+
+.iconLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-block: var(--space-5);
+  border-top: 1px solid var(--color-line-light);
+  color: var(--color-lily-muted);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+}
+
+.toTop {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-lily-text);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.toTop:hover {
+  color: var(--color-rose-light);
+}
+
+@media (max-width: 860px) {
+  .top {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .top {
+    grid-template-columns: 1fr;
+  }
+}

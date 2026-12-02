@@ -1,0 +1,230 @@
+.header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 50;
+}
+
+/* Tło z rozmyciem na pseudo-elemencie: backdrop-filter na samym nagłówku
+   zmieniłby punkt odniesienia dla fixed menu mobilnego. */
+.header::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: var(--header-h);
+  z-index: -1;
+  background: rgb(248 243 238 / 0.9);
+  box-shadow: 0 1px 0 var(--color-line);
+  backdrop-filter: saturate(1.2) blur(12px);
+  -webkit-backdrop-filter: saturate(1.2) blur(12px);
+  opacity: 0;
+  transition: opacity var(--dur-base) var(--ease-out);
+}
+
+.solid::before {
+  opacity: 1;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+  height: var(--header-h);
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.logoMark {
+  color: var(--color-rose);
+  transition: transform var(--dur-slow) var(--ease-out);
+}
+
+.logo:hover .logoMark {
+  transform: rotate(60deg);
+}
+
+.logoSecond {
+  margin-left: -0.15em;
+}
+
+.nav ul {
+  display: flex;
+  gap: clamp(1.25rem, 2.2vw, 2.4rem);
+  list-style: none;
+}
+
+.link {
+  position: relative;
+  padding: 0.5rem 0;
+  font-size: 0.8125rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--color-ink-soft);
+  transition: color var(--dur-base) var(--ease-out);
+}
+
+.link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.15rem;
+  height: 1px;
+  background: var(--color-rose-deep);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--dur-base) var(--ease-out);
+}
+
+.link:hover,
+.link[aria-current] {
+  color: var(--color-ink);
+}
+
+.link:hover::after,
+.link[aria-current]::after {
+  transform: scaleX(1);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.toggle {
+  display: none;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  margin-right: -0.6rem;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+/* Menu mobilne */
+.panel {
+  position: fixed;
+  inset: var(--header-h) 0 0;
+  overflow-y: auto;
+  background: var(--color-cream);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-8px);
+  transition:
+    opacity var(--dur-base) var(--ease-out),
+    transform var(--dur-base) var(--ease-out),
+    visibility 0s linear var(--dur-base);
+}
+
+.panelOpen {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition:
+    opacity var(--dur-base) var(--ease-out),
+    transform var(--dur-base) var(--ease-out),
+    visibility 0s;
+}
+
+.panelInner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100%;
+  padding-block: var(--space-6) var(--space-7);
+}
+
+.panelList {
+  list-style: none;
+  border-top: 1px solid var(--color-line);
+}
+
+.panelList li {
+  border-bottom: 1px solid var(--color-line);
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity 500ms var(--ease-out),
+    transform 500ms var(--ease-out);
+  transition-delay: calc(var(--i) * 50ms + 80ms);
+}
+
+.panelOpen .panelList li {
+  opacity: 1;
+  transform: none;
+}
+
+.panelLink {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-5);
+  padding: 1.15rem 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 7vw, 2.6rem);
+  line-height: 1.1;
+  text-decoration: none;
+}
+
+.panelNumber {
+  width: 1.75rem;
+  color: var(--color-rose-deep);
+  font-family: var(--font-accent);
+  font-size: 1rem;
+  font-style: italic;
+}
+
+.panelFooter {
+  display: grid;
+  gap: var(--space-5);
+  justify-items: start;
+  margin-top: var(--space-7);
+}
+
+.panelInstagram {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-ink-soft);
+  text-decoration: none;
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 960px) {
+  .nav {
+    display: none;
+  }
+
+  .toggle {
+    display: grid;
+  }
+}
+
+@media (max-width: 520px) {
+  .cta {
+    display: none;
+  }
+
+  .logo {
+    font-size: 0.95rem;
+    letter-spacing: 0.26em;
+  }
+}
+
+@media (min-width: 961px) {
+  .panel {
+    display: none;
+  }
+}

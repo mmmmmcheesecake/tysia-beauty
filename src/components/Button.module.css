@@ -1,0 +1,83 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  min-height: 52px;
+  padding: 0 1.75rem;
+  border: 1px solid transparent;
+  background: none;
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 450;
+  letter-spacing: 0.16em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color var(--dur-base) var(--ease-out),
+    border-color var(--dur-base) var(--ease-out),
+    color var(--dur-base) var(--ease-out);
+}
+
+.icon {
+  flex: none;
+  transition: transform var(--dur-base) var(--ease-out);
+}
+
+.button:hover .icon,
+.button:focus-visible .icon {
+  transform: translate(2px, -2px);
+}
+
+.primary {
+  background: var(--color-ink);
+  color: var(--color-cream);
+}
+
+.primary:hover {
+  background: var(--color-rose-deep);
+}
+
+.outline {
+  border-color: var(--color-line-strong);
+  color: var(--color-ink);
+}
+
+.outline:hover {
+  border-color: var(--color-ink);
+  background: var(--color-porcelain);
+}
+
+.light {
+  background: var(--color-lily-text);
+  color: var(--color-lily-deep);
+}
+
+.light:hover {
+  background: var(--color-rose-light);
+}
+
+.outlineLight {
+  border-color: var(--color-line-light);
+  color: var(--color-lily-text);
+}
+
+.outlineLight:hover {
+  border-color: var(--color-lily-text);
+  background: rgb(239 232 224 / 0.06);
+}
+
+.small {
+  min-height: 42px;
+  padding: 0 1.2rem;
+  font-size: 0.75rem;
+}
+
+@media (max-width: 420px) {
+  .button:not(.small) {
+    width: 100%;
+  }
+}
